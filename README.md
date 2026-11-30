@@ -2,6 +2,7 @@
 
 A banking fraud detection demo that scores transactions and explains each decision.
 
+live demo: https://gmmqoyyjfjs7vbcdnr6eke.streamlit.app/
 ## Features
 - Compares Logistic Regression, Random Forest and XGBoost
 - Handles imbalanced data with class weights
